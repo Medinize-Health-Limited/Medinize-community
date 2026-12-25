@@ -45,7 +45,7 @@
     "nuxt": "^2.15.8",
     "sweetalert2": "^7.33.1",
     "vue": "^2.6.14",
-    "vue-apexcharts": "^1.6.2",
+    "vue-apexcharts": "1.6.2",
     "vue-chartjs": "3.5.1",
     "vue-server-renderer": "^2.6.14",
     "vue-ssr-carousel": "^2.3.3",
