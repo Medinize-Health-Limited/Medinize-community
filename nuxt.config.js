@@ -34,6 +34,7 @@ export default {
     '~/plugins/axios',
     '~/plugins/bootstrap-vue.client',
     { src: '~/plugins/toastr.js', mode: 'client' },
+    '~/plugins/sweetalert.client.js',
     { src: "~/plugins/apexcharts", ssr: false },
     {
       src: '~/plugins/tawk-messenger.client.js',
@@ -65,25 +66,14 @@ export default {
 
   // Modules: https://go.nuxtjs.dev/config-modules
   modules: [
-    'nuxt-leaflet',
     // https://go.nuxtjs.dev/axios
     '@nuxtjs/axios',
     // https://go.nuxtjs.dev/pwa
     '@nuxtjs/pwa',
     // https://go.nuxtjs.dev/content
-    '@nuxt/content',
-    [
-      'nuxt-sweetalert2',
-      {
-        confirmButtonColor: '#FFFFFF'
-      }
-    ]
+    '@nuxt/content'
     // 'vue2-editor/nuxt'
   ],
-  sweetalert: {
-    confirmButtonColor: '#41b882',
-    cancelButtonColor: '#ff7674'
-  },
 
   // Axios module configuration: https://go.nuxtjs.dev/config-axios
   axios: {
